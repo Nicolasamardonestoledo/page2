@@ -1,0 +1,110 @@
+/* ===============================
+   CONFIGURACIÓN GENERAL
+   =============================== */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+/* ===============================
+   NAVBAR FIJA
+   =============================== */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(90deg, #083344, #0e7490);
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+/* ===============================
+   CONTENEDOR
+   =============================== */
+.container {
+    max-width: 900px;
+}
+
+/* ===============================
+   SECCIÓN COMPACTA
+   =============================== */
+.col {
+    background-color: white;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===============================
+   TÍTULOS
+   =============================== */
+h1 {
+    color: #083344;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #14532d;
+    font-size: 1.2rem;
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+
+/* ===============================
+   TEXTO MÁS CORTO
+   =============================== */
+p {
+    line-height: 1.5;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* ===============================
+   LISTA
+   =============================== */
+ul {
+    margin-top: 5px;
+    padding-left: 18px;
+}
+
+li {
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+/* ===============================
+   AJUSTE VISUAL DE SECCIONES
+   =============================== */
+#inicio,
+#servicios,
+#contacto {
+    padding-top: 10px;
+}
+
+/* ===============================
+   RESPONSIVE
+   =============================== */
+@media (max-width: 768px) {
+    .col {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

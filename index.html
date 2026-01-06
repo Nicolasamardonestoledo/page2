@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mini-Sitio Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark border-bottom">
+    <div class="container">
+        <a class="navbar-brand" href="#">MiSitio</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-label="Menú de navegación">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="navMain" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#inicio">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#servicios">Servicios</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#planes">Planes</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<header id="inicio" class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h1 class="display-5 fw-bold">Construye interfaces modernas</h1>
+            <p class="lead">
+                Bootstrap acelera tu desarrollo de componentes listos y responsive
+            </p>
+            <a class="btn btn-primary btn-lg me-2" href="#servicios">Ver Más</a>
+            <a class="btn btn-outline-secondary btn-lg" href="#contacto">Contáctanos</a>
+        </div>
+
+        <div class="col-lg-6 text-center mt-4 mt-lg-0">
+            <img class="img-fluid rounded" src="https://picsum.photos/900/500" alt="Ejemplo hero">
+        </div>
+    </div>
+</header>
+
+<section id="servicios" class="container my-5">
+    <h2 class="mb-4">Servicios</h2>
+    <p>Prototipado rápido, UI responsive y buenas prácticas.</p>
+
+    <div class="d-flex flex-wrap gap-2">
+        <button class="btn btn-primary">Comenzar</button>
+        <button class="btn btn-success">Ver demo</button>
+        <button class="btn btn-outline-secondary">Más info</button>
+    </div>
+</section>
+
+<section id="planes" class="container my-5">
+    <h2 class="mb-4">Planes</h2>
+
+    <div class="table-responsive">
+        <table class="table table-striped align-middle">
+            <thead>
+                <tr>
+                    <th>Plan</th>
+                    <th>Características</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Básico</td>
+                    <td>1 proyecto, soporte por email</td>
+                    <td>$0</td>
+                </tr>
+                <tr>
+                    <td>Pro</td>
+                    <td>Proyectos ilimitados, componentes premium</td>
+                    <td>$19/mes</td>
+                </tr>
+                <tr>
+                    <td>Empresa</td>
+                    <td>Soporte dedicado, SLA</td>
+                    <td>$49/mes</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="contacto" class="container my-5">
+    <h2 class="mb-4">Contacto</h2>
+
+    <form novalidate>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control" required>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required>
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="4" required></textarea>
+            </div>
+
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                    <label class="form-check-label" for="acepto">
+                        Acepto la política de datos
+                    </label>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <button class="btn btn-primary">Enviar</button>
+                <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+            </div>
+        </div>
+    </form>
+</section>
+
+<footer class="bg-light border-top py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between">
+        <span>© 2025 Mardinho</span>
+        <span>
+            <a href="#" class="link-secondary me-3">Privacidad</a>
+            <a href="#" class="link-secondary">Términos</a>
+        </span>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
